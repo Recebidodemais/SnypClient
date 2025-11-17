@@ -1,0 +1,2 @@
+# SnypClient
+Simple client
